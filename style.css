@@ -8,3 +8,16 @@
 .service-grid,.solution-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service.software{background:#f6f2fb;border-color:#e9e1f1}.software .web-icon{color:#80649a}@media(max-width:650px){.service-grid,.solution-grid{grid-template-columns:1fr}}
 
 .contact-methods{display:grid;grid-template-columns:1fr;gap:10px;margin:22px 0}.contact-methods a{display:block;border:1px solid #dce5e8;border-radius:6px;padding:12px 15px;background:#f6f9fa}.contact-methods span{display:block;font-size:11px;letter-spacing:1.5px;color:#647780}.contact-methods strong{display:block;font-size:17px;overflow-wrap:anywhere}.send-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}.email-button{background:#eaf0f3;color:#172e39}.contact button{white-space:normal}@media(max-width:400px){.send-actions{grid-template-columns:1fr}}
+
+.bars .bar-32{--h:32%}
+.bars .bar-46{--h:46%}
+.bars .bar-39{--h:39%}
+.bars .bar-57{--h:57%}
+.bars .bar-48{--h:48%}
+.bars .bar-68{--h:68%}
+.bars .bar-62{--h:62%}
+.bars .bar-82{--h:82%}
+.bars .bar-72{--h:72%}
+.bars .bar-95{--h:95%}
+.bars .bar-86{--h:86%}
+.bars .bar-100{--h:100%}
