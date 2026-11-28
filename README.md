@@ -17,3 +17,10 @@ Google Business Profile: https://maps.app.goo.gl/AbLF3cds9xkMJNgp6
 The page uses a Content Security Policy and SHA-384 resource integrity checks. Recalculate the matching integrity value in index.html whenever style.css or script.js changes, using LF-normalized file bytes.
 
 robots.txt and sitemap.xml are published. Search Console ownership verification and sitemap submission still require the owner account.
+
+
+## Portfolio
+
+`portfolio.html` catalogs 26 case studies in `projects/`. The five business examples use anonymized, adapted images; Daily Operations and Investor Flash use explicitly labeled illustrative reconstructions. Public analytics repositories are independent portfolio projects. No private source repositories or original client screenshots are included.
+
+Portfolio CSS and JavaScript are served from content-versioned files in `assets/` with integrity hashes. Update URLs and integrity attributes when changing the source files `portfolio.css` or `portfolio.js`. Extend sitemap.xml when adding case studies.
