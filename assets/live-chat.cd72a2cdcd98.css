@@ -1,0 +1,12 @@
+.dw-chat-launcher{position:fixed;right:22px;bottom:max(20px,env(safe-area-inset-bottom));z-index:1000;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #29434e;border-radius:13px;background:#122b36;color:#fff;box-shadow:0 3px 13px #122b3626;cursor:pointer;padding:0;transition:background .15s}
+.dw-chat-launcher:hover{background:#224652;filter:none}
+.dw-chat-launcher:focus-visible{outline:3px solid #d1af34;outline-offset:4px}
+.dw-chat-launcher[hidden],.dw-chat-fallback[hidden]{display:none!important}
+.dw-chat-launcher[aria-busy=true]{opacity:.65;cursor:wait}
+.dw-chat-tooltip{position:absolute;right:60px;white-space:nowrap;background:#122b36;color:#fff;border-radius:5px;padding:7px 11px;font:500 13px/1.5 'DM Sans',Arial,sans-serif;opacity:0;visibility:hidden;pointer-events:none}
+.dw-chat-launcher:hover .dw-chat-tooltip,.dw-chat-launcher:focus-visible .dw-chat-tooltip{opacity:1;visibility:visible}
+.dw-chat-fallback{position:fixed;right:22px;bottom:82px;z-index:1000;width:290px;max-width:calc(100vw - 32px);background:#fff;border:1px solid #dce5e9;border-radius:10px;padding:22px;box-shadow:0 8px 30px #122b3625;color:#122b36;font:15px/1.6 'DM Sans',Arial,sans-serif}
+.dw-chat-fallback p{margin:0 10px 15px 0}.dw-chat-fallback a{display:block;font-size:14px;text-decoration:underline;margin:9px 0;overflow-wrap:anywhere}
+.dw-chat-fallback-close{position:absolute;right:8px;top:5px;border:0;background:transparent;color:#4e6670;font-size:24px;padding:2px 5px;cursor:pointer}
+@media(max-width:650px){.dw-chat-launcher{right:16px;bottom:max(16px,env(safe-area-inset-bottom))}.dw-chat-fallback{right:16px;bottom:76px}}
+@media(prefers-reduced-motion:reduce){.dw-chat-launcher{transition:none}}

@@ -28,14 +28,14 @@ Portfolio CSS and JavaScript are served from content-versioned files in `assets/
 
 ## Floating contact panel
 
-A self-contained Message us panel is loaded on every page. It opens the visitor's SMS or email app; it is not a real-time chat service. No messages are stored by this static site. Source: contact-widget.css and contact-widget.js. Production files use content-versioned paths and integrity hashes.
+Every page uses one compact 48px branded chat launcher. SMS and email contact options appear if live chat cannot connect. The old Message us widget is no longer loaded.
 
-To activate live chat, obtain the site owner's Tawk.to Property/Widget ID or embed snippet from Administration > Chat Widget. Review the vendor resources required by the Content Security Policy before integrating; do not broadly disable the policy. Never put dashboard credentials or private API keys in the site.
+The owner-provided Tawk.to widget is configured. Never put dashboard credentials or private API keys in the site.
 
 
 ## Live chat
 
-Tawk.to live chat is enabled on all pages via live-chat.js and its versioned asset. The loader uses the owner-provided public widget ID. Once the Tawk API reports loaded, the SMS/email fallback panel is removed to avoid duplicate launchers. If Tawk is blocked, the fallback remains available. The CSP allows Tawk HTTPS and WebSocket resources; inline styles are allowed for the vendor widget, while inline executable scripts and eval remain blocked.
+Tawk.to live chat is enabled on all pages via live-chat.js, live-chat.css and their versioned assets. The provider loads only when a visitor clicks the custom launcher. Opening chat hides the launcher; minimizing chat hides the provider widget and restores the launcher, preventing overlapping buttons. Connection failures expose compact SMS/email contact options. The CSP allows Tawk HTTPS and WebSocket resources; inline styles are allowed for the vendor widget, while inline executable scripts and eval remain blocked.
 
 Chat availability and replies are managed from the owner's Tawk.to dashboard or mobile app. No private account credentials are stored in this repository.
 
