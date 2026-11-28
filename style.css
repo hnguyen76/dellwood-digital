@@ -21,3 +21,4 @@
 .bars .bar-95{--h:95%}
 .bars .bar-86{--h:86%}
 .bars .bar-100{--h:100%}
+.logo-brand{align-self:stretch}.logo-brand img{display:block;width:100px;height:100px;object-fit:contain}@media(max-width:650px){.logo-brand img{width:76px;height:76px}}

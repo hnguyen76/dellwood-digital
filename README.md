@@ -8,4 +8,12 @@ Static HTML, CSS and JavaScript. GitHub Pages publishes the root of the main bra
 
 Contact actions open the visitor's SMS or email app; there is no server-side message delivery.
 
-Dellwood Digital is a working brand name. No custom domain has been purchased or configured.
+Live website: https://dellwooddigital.com/
+
+Custom domain registered with Spaceship. GitHub Pages enforces HTTPS.
+
+Google Business Profile: https://maps.app.goo.gl/AbLF3cds9xkMJNgp6
+
+The page uses a Content Security Policy and SHA-384 resource integrity checks. Recalculate the matching integrity value in index.html whenever style.css or script.js changes, using LF-normalized file bytes.
+
+robots.txt and sitemap.xml are published. Search Console ownership verification and sitemap submission still require the owner account.
