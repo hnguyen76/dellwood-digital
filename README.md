@@ -24,3 +24,10 @@ robots.txt and sitemap.xml are published. Search Console ownership verification 
 `portfolio.html` catalogs 26 case studies in `projects/`. The five business examples use anonymized, adapted images; Daily Operations and Investor Flash use explicitly labeled illustrative reconstructions. Public analytics repositories are independent portfolio projects. No private source repositories or original client screenshots are included.
 
 Portfolio CSS and JavaScript are served from content-versioned files in `assets/` with integrity hashes. Update URLs and integrity attributes when changing the source files `portfolio.css` or `portfolio.js`. Extend sitemap.xml when adding case studies.
+
+
+## Floating contact panel
+
+A self-contained Message us panel is loaded on every page. It opens the visitor's SMS or email app; it is not a real-time chat service. No messages are stored by this static site. Source: contact-widget.css and contact-widget.js. Production files use content-versioned paths and integrity hashes.
+
+To activate live chat, obtain the site owner's Tawk.to Property/Widget ID or embed snippet from Administration > Chat Widget. Review the vendor resources required by the Content Security Policy before integrating; do not broadly disable the policy. Never put dashboard credentials or private API keys in the site.
