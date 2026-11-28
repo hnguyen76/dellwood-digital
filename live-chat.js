@@ -10,7 +10,7 @@
       <span class="dw-chat-tooltip" aria-hidden="true">Chat with us</span>
     </button>
     <aside id="dw-chat-fallback" class="dw-chat-fallback" aria-label="Other ways to contact us" hidden>
-      <button class="dw-chat-fallback-close" type="button" aria-label="Close contact options">×</button>
+      <button class="dw-chat-fallback-close" type="button" aria-label="Close contact options">Ã—</button>
       <p role="status">Chat is taking a little longer to connect. You can also reach us directly.</p>
       <a href="sms:+16785512218">Text 678-551-2218</a>
       <a href="mailto:hello@dellwooddigital.com">hello@dellwooddigital.com</a>
@@ -18,6 +18,17 @@
   document.body.appendChild(root);
   const launcher = root.querySelector('#dw-chat-launcher');
   const fallback = root.querySelector('#dw-chat-fallback');
+  // The provider renders its footer in a separate frame; leave chat frames intact.
+  function hideProviderFooter() {
+    document.querySelectorAll('iframe[title="Visit tawk.to"]').forEach(frame => {
+      if (frame.style.getPropertyValue('display') !== 'none' || frame.style.getPropertyPriority('display') !== 'important') {
+        frame.style.setProperty('display', 'none', 'important');
+      }
+    });
+  }
+  const footerObserver = new MutationObserver(hideProviderFooter);
+  footerObserver.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['title', 'style'] });
+  hideProviderFooter();
   const api = window.Tawk_API = window.Tawk_API || {};
   let ready = typeof api.maximize === 'function';
   let loading = false;
