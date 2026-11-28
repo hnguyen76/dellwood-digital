@@ -25,10 +25,19 @@ robots.txt and sitemap.xml are published. Search Console ownership verification 
 
 Portfolio CSS and JavaScript are served from content-versioned files in `assets/` with integrity hashes. Update URLs and integrity attributes when changing the source files `portfolio.css` or `portfolio.js`. Extend sitemap.xml when adding case studies.
 
+Versioned asset names use the first 12 hex characters of the SHA-256 of the LF-normalized source file. Keep each root source file identical to the asset the pages load.
+
+
+## Images
+
+Portfolio previews are WebP: `assets/portfolio/<name>.webp` (full size, used on project pages) and `<name>-card.webp` (800px wide, used on cards). Keep new images under roughly 150 KB.
+
+The header uses `dellwood-digital-logo-200.png`, a transparent version of the logo. `dellwood-digital-logo.png` (512px) is the structured-data logo, `apple-touch-icon.png` is the 180px home-screen icon, and `og-image.png` (1200×630) is the link preview image on every page.
+
 
 ## Floating contact panel
 
-Every page uses one compact 48px branded chat launcher. SMS and email contact options appear if live chat cannot connect. The old Message us widget is no longer loaded.
+Every page uses one compact 48px branded chat launcher. SMS and email contact options appear if live chat cannot connect. The old Message us widget and its files have been removed.
 
 The owner-provided Tawk.to widget is configured. Never put dashboard credentials or private API keys in the site.
 
