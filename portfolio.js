@@ -1,5 +1,5 @@
 (() => {
-  const cards = [...document.querySelectorAll('[data-category]')];
+  const cards = [...document.querySelectorAll('#project-catalog [data-category]')];
   const buttons = [...document.querySelectorAll('[data-filter]')];
   const search = document.querySelector('#project-search');
   const empty = document.querySelector('#project-empty');

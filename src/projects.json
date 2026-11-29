@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "weekly-operations",
+    "featured": true,
+    "card": "<article class=\"project-card\" data-category=\"Power BI\" data-keywords=\" Power BI  DAX  Power Query  PBIP / TMDL \"><a href=\"/projects/weekly-operations.html\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" width=\"1280\" height=\"800\" src=\"/assets/portfolio/weekly-operations-card.webp\" alt=\"\"></a><div class=\"project-card-body\"><div class=\"eyebrow\">Power BI · ANONYMIZED</div><h3>Weekly Operations Scorecard</h3><p>Bring new work, starts and completions into one weekly view, with consistent KPI definitions for management reviews.</p><div class=\"tech-tags\"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>PBIP / TMDL</span></div><a class=\"case-link\" href=\"/projects/weekly-operations.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "daily-operations",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Power BI\" data-keywords=\" Power BI  DAX  Python  Microsoft Fabric  Gold data modeling \"><a href=\"/projects/daily-operations.html\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" width=\"1280\" height=\"800\" src=\"/assets/portfolio/daily-operations-card.webp\" alt=\"\"></a><div class=\"project-card-body\"><div class=\"eyebrow\">Power BI · ANONYMIZED</div><h3>Daily Operations Dashboard</h3><p>Yesterday’s activity, the current pipeline and issues needing attention.</p><div class=\"tech-tags\"><span>Power BI</span><span>DAX</span><span>Python</span><span>Microsoft Fabric</span></div><a class=\"case-link\" href=\"/projects/daily-operations.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "labor-cost",
+    "featured": true,
+    "card": "<article class=\"project-card\" data-category=\"Power BI\" data-keywords=\" Power BI  DAX  Power Query  Payroll &amp; GL modeling \"><a href=\"/projects/labor-cost.html\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" width=\"1280\" height=\"800\" src=\"/assets/portfolio/labor-cost-card.webp\" alt=\"\"></a><div class=\"project-card-body\"><div class=\"eyebrow\">Power BI · ANONYMIZED</div><h3>Labor Cost &amp; Productivity</h3><p>Compare payroll and revenue over matching periods to investigate labor cost, productivity and job profitability.</p><div class=\"tech-tags\"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Payroll &amp; GL modeling</span></div><a class=\"case-link\" href=\"/projects/labor-cost.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "investor-flash",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Power BI\" data-keywords=\" Power BI  DAX  Python  PBIP / TMDL \"><a href=\"/projects/investor-flash.html\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" width=\"1280\" height=\"800\" src=\"/assets/portfolio/investor-flash-card.webp\" alt=\"\"></a><div class=\"project-card-body\"><div class=\"eyebrow\">Power BI · ANONYMIZED</div><h3>Investor Flash Dashboard</h3><p>A compact leadership view of performance, working capital and work ahead.</p><div class=\"tech-tags\"><span>Power BI</span><span>DAX</span><span>Python</span><span>PBIP / TMDL</span></div><a class=\"case-link\" href=\"/projects/investor-flash.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "travel-platform",
+    "featured": true,
+    "card": "<article class=\"project-card\" data-category=\"Full stack\" data-keywords=\" HTML / CSS / JavaScript  FastAPI  Python  SQLAlchemy  PostgreSQL  Alembic \"><a href=\"/projects/travel-platform.html\" tabindex=\"-1\" aria-hidden=\"true\"><img loading=\"lazy\" width=\"1280\" height=\"800\" src=\"/assets/portfolio/travel-platform-card.webp\" alt=\"\"></a><div class=\"project-card-body\"><div class=\"eyebrow\">Full stack · ANONYMIZED</div><h3>Travel Booking &amp; Agency Platform</h3><p>Connect customer flight searches and booking requests with agency staff workflows and back-office follow-up.</p><div class=\"tech-tags\"><span>HTML / CSS / JavaScript</span><span>FastAPI</span><span>Python</span><span>SQLAlchemy</span></div><a class=\"case-link\" href=\"/projects/travel-platform.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "program-portfolio",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Power BI  DAX  Python  pandas  NumPy  Streamlit  Plotly \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Program &amp; Workforce Portfolio Analytics</h3><p>Financial control, labor utilization and governance across a synthetic program portfolio.</p><div class=\"tech-tags\"><span>Power BI</span><span>DAX</span><span>Python</span><span>pandas</span></div><a class=\"case-link\" href=\"/projects/program-portfolio.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "automobile-intelligence",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  pandas  NumPy  Streamlit  Plotly  Power BI  DAX \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Automobile Intelligence</h3><p>Explore vehicle inventory, asking prices and the drivers of pricing differences.</p><div class=\"tech-tags\"><span>Python</span><span>pandas</span><span>NumPy</span><span>Streamlit</span></div><a class=\"case-link\" href=\"/projects/automobile-intelligence.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "marketing-performance",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  HTML  CSS  JavaScript \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Cross-Channel Marketing Performance</h3><p>Compare Facebook, Google and TikTok campaigns through consistent metrics.</p><div class=\"tech-tags\"><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class=\"case-link\" href=\"/projects/marketing-performance.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "ga4-commerce",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  GA4 export data  BigQuery export  HTML  JSON \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>GA4 Commerce KPI Reporting</h3><p>Turn a GA4 BigQuery export into an accessible commerce performance report.</p><div class=\"tech-tags\"><span>Python</span><span>GA4 export data</span><span>BigQuery export</span><span>HTML</span></div><a class=\"case-link\" href=\"/projects/ga4-commerce.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "passenger-experience",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  Jupyter  HTML  Playwright \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Airline Passenger Experience</h3><p>Explore survey satisfaction and service-quality patterns.</p><div class=\"tech-tags\"><span>Python</span><span>Jupyter</span><span>HTML</span><span>Playwright</span></div><a class=\"case-link\" href=\"/projects/passenger-experience.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "healthcare-ecosystem",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  HTML  CSS  JavaScript  CSV \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Connected Healthcare Analytics</h3><p>A demonstration of clinical-risk cohorts and connected-device operations.</p><div class=\"tech-tags\"><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class=\"case-link\" href=\"/projects/healthcare-ecosystem.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "fraud-risk",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  pandas  scikit-learn  Streamlit  Plotly \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Banking Fraud &amp; Risk Analytics</h3><p>Compare classification, anomaly detection and review-queue scoring.</p><div class=\"tech-tags\"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>Streamlit</span></div><a class=\"case-link\" href=\"/projects/fraud-risk.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "retail-sales",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  HTML  JavaScript \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Retail Sales Intelligence</h3><p>A browser dashboard for sales patterns and customer purchasing behavior.</p><div class=\"tech-tags\"><span>Python</span><span>HTML</span><span>JavaScript</span></div><a class=\"case-link\" href=\"/projects/retail-sales.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "grocery-performance",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  HTML  CSV  Quarto report source \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Grocery Sales &amp; Margin Analytics</h3><p>Connect category, regional and promotional performance.</p><div class=\"tech-tags\"><span>Python</span><span>HTML</span><span>CSV</span><span>Quarto report source</span></div><a class=\"case-link\" href=\"/projects/grocery-performance.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "supply-chain",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  pandas  HTML  CSV \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Supply Chain Risk Analytics</h3><p>Explore trade exposure, freight stress and port congestion.</p><div class=\"tech-tags\"><span>Python</span><span>pandas</span><span>HTML</span><span>CSV</span></div><a class=\"case-link\" href=\"/projects/supply-chain.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "ev-market",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  HTML  JSON  SVG \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Electric Vehicle Market Explorer</h3><p>Compare brands, market segments, pricing and vehicle attributes.</p><div class=\"tech-tags\"><span>Python</span><span>HTML</span><span>JSON</span><span>SVG</span></div><a class=\"case-link\" href=\"/projects/ev-market.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "commerce-trends",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  pandas  NumPy  Matplotlib  HTML \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Commerce Sales &amp; Product Trends</h3><p>Explore product performance, regions and purchasing patterns.</p><div class=\"tech-tags\"><span>Python</span><span>pandas</span><span>NumPy</span><span>Matplotlib</span></div><a class=\"case-link\" href=\"/projects/commerce-trends.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "global-markets",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  pandas  HTML  JavaScript \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Global Market Indicators</h3><p>A reproducible view of historical global market indicators.</p><div class=\"tech-tags\"><span>Python</span><span>pandas</span><span>HTML</span><span>JavaScript</span></div><a class=\"case-link\" href=\"/projects/global-markets.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "equity-history",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  pandas  Matplotlib \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Equity Price &amp; Risk Research</h3><p>A reproducible historical OHLCV analysis for a listed equity.</p><div class=\"tech-tags\"><span>Python</span><span>pandas</span><span>Matplotlib</span></div><a class=\"case-link\" href=\"/projects/equity-history.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "global-development",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  pandas  Plotly  Streamlit \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Global Poverty &amp; Inequality</h3><p>Explore country and regional development indicators.</p><div class=\"tech-tags\"><span>Python</span><span>pandas</span><span>Plotly</span><span>Streamlit</span></div><a class=\"case-link\" href=\"/projects/global-development.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "teen-wellbeing",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  pandas  Matplotlib  Seaborn  HTML \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Teen Wellbeing Data Exploration</h3><p>Explore relationships in a teen social-media and wellbeing dataset.</p><div class=\"tech-tags\"><span>Python</span><span>pandas</span><span>Matplotlib</span><span>Seaborn</span></div><a class=\"case-link\" href=\"/projects/teen-wellbeing.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "symptom-explorer",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  pandas  NumPy  Streamlit  Plotly \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Symptom Analytics &amp; Similarity Sandbox</h3><p>A demonstrator for high-dimensional symptom exploration.</p><div class=\"tech-tags\"><span>Python</span><span>pandas</span><span>NumPy</span><span>Streamlit</span></div><a class=\"case-link\" href=\"/projects/symptom-explorer.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "content-catalog",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  pandas  NumPy  Matplotlib \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>Streaming Content Catalog Analysis</h3><p>Turn a content catalog into a structured exploratory report.</p><div class=\"tech-tags\"><span>Python</span><span>pandas</span><span>NumPy</span><span>Matplotlib</span></div><a class=\"case-link\" href=\"/projects/content-catalog.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "football-history",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  HTML  CSS  JavaScript \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>NFL Historical Sports Analytics</h3><p>Explore historical game outcomes and market context.</p><div class=\"tech-tags\"><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class=\"case-link\" href=\"/projects/football-history.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "world-cup-history",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Analytics\" data-keywords=\" Python  HTML  JavaScript \"><div class=\"project-card-body\"><div class=\"eyebrow\">Analytics · INDEPENDENT PORTFOLIO</div><h3>World Cup Historical Analytics</h3><p>A static dashboard for tournament and market-history exploration.</p><div class=\"tech-tags\"><span>Python</span><span>HTML</span><span>JavaScript</span></div><a class=\"case-link\" href=\"/projects/world-cup-history.html\">Explore the project</a></div></article>"
+  },
+  {
+    "slug": "sports-tracker",
+    "featured": false,
+    "card": "<article class=\"project-card\" data-category=\"Software\" data-keywords=\" Python  SQLite  HTML  JavaScript \"><div class=\"project-card-body\"><div class=\"eyebrow\">Software · INDEPENDENT PORTFOLIO</div><h3>Sports Data &amp; Workflow Automation</h3><p>A data-tracking application with live-score presentation and historical grading.</p><div class=\"tech-tags\"><span>Python</span><span>SQLite</span><span>HTML</span><span>JavaScript</span></div><a class=\"case-link\" href=\"/projects/sports-tracker.html\">Explore the project</a></div></article>"
+  }
+]

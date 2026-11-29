@@ -1,67 +1,96 @@
 # Dellwood Digital
 
-Business marketing website for Power BI development, full stack web development, CRM and ERP integration, and custom software.
+Business website for Power BI development, websites, CRM/ERP integration and custom software. Live at https://dellwooddigital.com/. GitHub Pages serves the repository root from `main`; no application server or production package install is needed.
 
-## Hosting
+## Edit, build and verify
 
-Static HTML, CSS and JavaScript. GitHub Pages publishes the root of the main branch.
+Requirements: Python 3.10+ for the build and checks; Node.js 22+ for interaction tests. No third-party packages are required.
 
-The custom `404.html` recovers the malformed Google Maps website URL `/%23` by redirecting it to `/`. Other missing paths retain a page-not-found message and a homepage link. Its inline redirect is allowed by an exact CSP hash; update that hash if the script changes. The Google Business Profile website URL should be `https://dellwooddigital.com/`, without an encoded `#`.
+```sh
+python3 scripts/build.py
+python3 scripts/build.py --check
+python3 scripts/check.py
+python3 -m unittest discover -s tests -p 'test_*.py'
+node --test tests/*.test.cjs
+```
 
-Contact actions open the visitor's SMS or email app; there is no server-side message delivery.
+Edit source files, run the build, review the generated diff, and commit both source and generated output. Do not edit generated root HTML or versioned assets directly. To create a separate, complete static preview folder:
 
-Live website: https://dellwooddigital.com/
+```sh
+python3 scripts/build.py --output /tmp/dellwood-preview
+python3 -m http.server 3000 --bind 0.0.0.0 --directory /tmp/dellwood-preview
+```
 
-Custom domain registered with Spaceship. GitHub Pages enforces HTTPS.
+The GitHub Actions workflow runs build freshness, links, anchors, asset hashes, sitemap and interaction checks on pushes and pull requests. GitHub Pages retains its existing branch-based deployment; this validation workflow does not gate that automatic deployment. Use pull requests and make the validation check required in repository rules to enforce review before changes reach `main`.
+
+## Source layout
+
+- `src/pages/`: public page templates, including the 26 case studies, privacy page and custom 404.
+- `src/partials/`: shared header and footer. Internal shared links are root-relative.
+- `src/projects.json`: project-card content, catalog order and featured-project flags. A new entry requires a matching project template.
+- Root CSS/JS files: editable asset sources. `about-faq.css` is now included as source as well.
+- `site.config.json`: the two public integration settings; never add credentials here.
+- `scripts/build.py`: generates pages, SHA-256 versioned CSS/JS filenames, SHA-384 integrity attributes, optional provider CSP permissions, public config JS and sitemap.
+- `scripts/check.py`: checks generated public pages and their local dependencies.
+
+The generator was reconstructed from the already-public website; no private repositories, client source, original screenshots or private build scripts were imported. It replaces the earlier dependency on a build script outside this repo. Shared page edits now live here and can be reproduced from a clean checkout.
+
+Old versioned assets are retained so visitors with cached HTML can still load them. A root CSS/JS source must match the current version the generated pages load. LF-normalized bytes are used for hashes. Executable inline scripts require an exact CSP hash; the custom 404 redirect has one.
+
+## Contact form: activation pending
+
+Email and SMS contact options are active. They open the visitor's own app, where the visitor reviews and sends the message. Tawk.to remains available separately.
+
+The direct inquiry form is implemented but disabled until the owner supplies a real Formspree endpoint. To activate it:
+
+1. Create a form in the owner's Formspree account, choose the recipient address and complete its verification. Review plan limits and spam settings. Domain restrictions should allow `dellwooddigital.com` and `www.dellwooddigital.com`.
+2. Copy its public endpoint, such as `https://formspree.io/f/FORM_ID`, into `formspreeEndpoint` in `site.config.json`. Use the real ID; no API key or dashboard password belongs in the repo.
+3. Run the build and checks, then deploy the generated output.
+4. Send a real test inquiry from the live website and confirm receipt in the recipient inbox and Formspree dashboard. Automated tests mock responses and do not establish real delivery.
+
+Activation reveals a reply-email field and Send project inquiry button. Success is shown only after an HTTP success response; failure preserves the message, offers email/SMS alternatives and permits retry. The form includes a honeypot, input limits, duplicate-submit protection and a 20-second timeout. Provider acceptance is not a guarantee of inbox delivery.
+
+Official AJAX integration: https://help.formspree.io/articles/building-your-form/submit-forms-with-javascript-ajax/
+
+## Analytics: activation pending
+
+GA4 is prepared but disabled until a real measurement ID is supplied. No GA tag or analytics consent panel appears while the ID is empty.
+
+1. Create a GA4 web data stream for `https://dellwooddigital.com/` in the owner's Google Analytics account.
+2. Disable Enhanced Measurement for that stream. This implementation sends explicit events, sanitizes page URLs and avoids collecting form values; automatic events should not bypass those controls.
+3. Set the public `ga4MeasurementId` to the real `G-...` ID in `site.config.json`, rebuild, verify and deploy.
+4. Accept analytics on a test visit and confirm events in GA4 Realtime. Declining should make no GA requests. Use footer Analytics preferences to change the choice. Do Not Track and Global Privacy Control keep analytics off.
+5. Mark `generate_lead` as a key event if desired. `contact_click` measures an intent to call/email/text; it does not confirm a sent message or completed call.
+
+Events: `page_view`, `select_content` (project selection), `contact_click` (phone/email/SMS), and `generate_lead` (successful direct inquiry). Names, email addresses and message bodies are not event parameters. URL queries/fragments are excluded from page-location data; referrers are reduced to their origin. Advertising features are disabled. Visitors must accept before the tag loads; their choice is stored locally.
+
+After updating the Google Business Profile website URL, use a campaign link for attribution if desired:
+`https://dellwooddigital.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp`
+
+GA4 configuration reference: https://developers.google.com/analytics/devguides/collection/ga4/reference/config
+
+## Domain, Google Maps and 404s
+
+The domain is registered with Spaceship. GitHub Pages enforces HTTPS. Preserve `CNAME` and `.nojekyll`.
 
 Google Business Profile: https://maps.app.goo.gl/AbLF3cds9xkMJNgp6
 
-The page uses a Content Security Policy and SHA-384 resource integrity checks. Recalculate the matching integrity value in index.html whenever style.css or script.js changes, using LF-normalized file bytes.
+The profile website URL should be `https://dellwooddigital.com/` (or the campaign URL above), without `/%23`. The custom 404 recovers `/%23` and `/%23/` in JavaScript by redirecting to `/`, preserving any query and actual fragment. Other missing paths retain a page-not-found message and homepage link. Without JavaScript, the homepage link remains available. GitHub Pages still returns HTTP 404 for the malformed request before the client redirect; correcting the Maps URL remains the preferred fix.
 
-robots.txt and sitemap.xml are published.
+## Search and content
 
+Search Console ownership is verified by the `google-site-verification` meta tag in the homepage template. Keep it. The sitemap has already been submitted; the build now includes all indexable page templates automatically and excludes `404.html`. Indexing status must be checked in the owner's Search Console account.
 
-## Search Console
+The portfolio contains anonymized business examples and independent public projects. Daily Operations and Investor Flash are labeled illustrative reconstructions. Preserve these disclosures. Do not invent client endorsements, measured savings or performance claims. Featured case studies describe supported capabilities and business value without presenting unverified numerical results.
 
-Setup (complete):
-- Ownership is verified with the `google-site-verification` meta tag in index.html. Keep that tag in place.
-- sitemap.xml has been submitted. It lists all 28 pages (home, portfolio and 26 case studies). Google re-reads the submitted sitemap, so new pages only need to be added to sitemap.xml.
+## Images and branding
 
-Current indexing status is not tracked in this repository. Check it in the owner's Search Console account under Indexing → Pages and Indexing → Sitemaps.
+Portfolio previews use WebP under `assets/portfolio/`; card versions are 800px wide. Keep new images under roughly 150 KB and include dimensions and appropriate alt text.
 
+`dellwood-digital-logo-200.png` is the transparent header logo. The 512px logo is used in structured data, `apple-touch-icon.png` is the 180px home-screen icon, and `og-image.png` is the 1200×630 link-preview image.
 
-## Portfolio
+## Live chat and privacy
 
-`portfolio.html` catalogs 26 case studies in `projects/`. The five business examples use anonymized, adapted images; Daily Operations and Investor Flash use explicitly labeled illustrative reconstructions. Public analytics repositories are independent portfolio projects. No private source repositories or original client screenshots are included.
+The owner-provided Tawk.to widget loads only after clicking the custom launcher. Opening chat hides that launcher; minimizing restores it. Connection failures show SMS/email alternatives. Replies and availability are managed through the owner's Tawk.to account. Never store dashboard credentials or private API keys in this repo.
 
-Portfolio CSS and JavaScript are served from content-versioned files in `assets/` with integrity hashes. Update URLs and integrity attributes when changing the source files `portfolio.css` or `portfolio.js`. Extend sitemap.xml when adding case studies.
-
-portfolio.html, the case-study pages, the homepage portfolio teaser and sitemap.xml are generated by a private build script that is not in this repository. It writes to a temporary folder by default and reports differences from this repo. Make shared header, footer or card changes in that script as well, so the next build does not undo them.
-
-Versioned asset names use the first 12 hex characters of the SHA-256 of the LF-normalized source file. Keep each root source file identical to the asset the pages load.
-
-
-## Images
-
-Portfolio previews are WebP: `assets/portfolio/<name>.webp` (full size, used on project pages) and `<name>-card.webp` (800px wide, used on cards). Keep new images under roughly 150 KB.
-
-The header uses `dellwood-digital-logo-200.png`, a transparent version of the logo. `dellwood-digital-logo.png` (512px) is the structured-data logo, `apple-touch-icon.png` is the 180px home-screen icon, and `og-image.png` (1200×630) is the link preview image on every page.
-
-
-## Floating contact panel
-
-Every page uses one compact 48px branded chat launcher. SMS and email contact options appear if live chat cannot connect. The old Message us widget and its files have been removed.
-
-The owner-provided Tawk.to widget is configured. Never put dashboard credentials or private API keys in the site.
-
-
-## Live chat
-
-Tawk.to live chat is enabled on all pages via live-chat.js, live-chat.css and their versioned assets. The provider loads only when a visitor clicks the custom launcher. Opening chat hides the launcher; minimizing chat hides the provider widget and restores the launcher, preventing overlapping buttons. Connection failures expose compact SMS/email contact options. The CSP allows Tawk HTTPS and WebSocket resources; inline styles are allowed for the vendor widget, while inline executable scripts and eval remain blocked.
-
-Chat availability and replies are managed from the owner's Tawk.to dashboard or mobile app. No private account credentials are stored in this repository.
-
-
-## Navigation and portfolio search
-
-All pages include desktop/mobile navigation and a skip-to-content link. Mobile navigation uses native details with Escape/outside-click dismissal in navigation.js. The project catalog search combines keywords with category filters; full technology keywords are in data-keywords attributes. Update content-versioned assets and their integrity hashes when changing navigation or portfolio source files.
+`privacy.html` is generated with the actual enabled/disabled state of Formspree and GA4. Keep it accurate when changing providers or data handling. Contact messages are not written to local storage. Google Fonts and GitHub Pages remain external service dependencies.

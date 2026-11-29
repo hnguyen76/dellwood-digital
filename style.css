@@ -22,3 +22,25 @@
 .bars .bar-86{--h:86%}
 .bars .bar-100{--h:100%}
 .logo-brand{align-self:stretch}.logo-brand img{display:block;width:100px;height:100px;object-fit:contain}@media(max-width:650px){.logo-brand img{width:76px;height:76px}}
+
+/* Inquiry and analytics controls */
+[hidden]{display:none!important}
+.hero h1{font-size:clamp(2.5rem,4.5vw,4rem);overflow-wrap:break-word}
+.hero-copy>p{max-width:34rem}
+label,.form-note{font-size:.875rem}
+.form-note a,.analytics-panel a{text-decoration:underline}
+.form-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.direct-submit{margin-top:1rem}
+button:disabled{opacity:.65;cursor:wait}
+.footer-links{flex-wrap:wrap}
+.analytics-preferences{font:inherit;color:inherit;border:0;background:none;padding:0;text-decoration:underline;cursor:pointer}
+.analytics-panel{position:fixed;z-index:1000;bottom:1rem;left:1rem;max-width:30rem;width:calc(100% - 2rem);padding:1.25rem;background:#fff;color:var(--ink);border:1px solid #bdcbd2;border-radius:.5rem;box-shadow:0 8px 30px #122b3630;font-size:.875rem}
+.analytics-panel p{margin:0 0 1rem}
+.analytics-panel>div{display:flex;flex-wrap:wrap;gap:.75rem}
+.analytics-panel button{padding:.65rem 1rem;border:1px solid #83969e;border-radius:.25rem;background:#f6f8f9;color:var(--ink);cursor:pointer}
+.analytics-panel button:first-child{background:var(--yellow)}
+.featured-projects{margin-bottom:2rem}
+.privacy-content{max-width:52rem}
+.privacy-content p,.privacy-content li{font-size:1rem}
+@media(max-width:400px){.actions{flex-wrap:wrap}.contact form{padding:1rem}.hero h1{font-size:2.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
