@@ -6,6 +6,8 @@ Business marketing website for Power BI development, full stack web development,
 
 Static HTML, CSS and JavaScript. GitHub Pages publishes the root of the main branch.
 
+The custom `404.html` recovers the malformed Google Maps website URL `/%23` by redirecting it to `/`. Other missing paths retain a page-not-found message and a homepage link. Its inline redirect is allowed by an exact CSP hash; update that hash if the script changes. The Google Business Profile website URL should be `https://dellwooddigital.com/`, without an encoded `#`.
+
 Contact actions open the visitor's SMS or email app; there is no server-side message delivery.
 
 Live website: https://dellwooddigital.com/
