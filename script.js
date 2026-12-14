@@ -1,8 +1,3 @@
-document.querySelectorAll('[data-service]').forEach(link => link.addEventListener('click', () => {
-  const select = document.querySelector('[name="service"]');
-  if (select) select.value = link.dataset.service;
-}));
-
 function createContactUrl(channel, values, userAgent = '') {
   const body = `Hello Dellwood Digital,\n\nMy name is ${values.name}.\nService: ${values.service}\n\n${values.message}`;
   if (channel === 'email') {
@@ -15,6 +10,20 @@ function createContactUrl(channel, values, userAgent = '') {
 (() => {
   const form = document.querySelector('#contact-message');
   if (!form) return;
+
+  const service = form.elements.service;
+  document.querySelectorAll('[data-service]').forEach(link => link.addEventListener('click', () => {
+    service.value = link.dataset.service;
+  }));
+
+  const projectService = document.querySelector('#project-service');
+  if (projectService) {
+    projectService.disabled = false;
+    document.querySelector('#project-continue').addEventListener('click', () => {
+      if (projectService.value) service.value = projectService.value;
+    });
+  }
+
   const endpoint = window.DELLWOOD_CONFIG?.formspreeEndpoint || '';
   const enabled = /^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/.test(endpoint);
   const feedback = document.querySelector('#feedback');

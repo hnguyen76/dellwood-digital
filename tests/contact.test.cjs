@@ -9,10 +9,18 @@ function setup({endpoint = '', fetchImpl = async () => ({ok: true}), valid = tru
   const listeners = {}, events = [];
   const buttons = [{value: 'web', hidden: true, disabled: true}, {value: 'sms'}, {value: 'email'}];
   const email = {disabled: true, required: false};
+  const service = {value: 'Power BI development'};
+  const projectService = {value: '', disabled: true};
+  const projectContinue = {addEventListener: (name, callback) => { listeners.projectContinue = callback; }};
+  const serviceLink = {
+    dataset: {service: 'Full stack web development'},
+    addEventListener: (name, callback) => { listeners.serviceLink = callback; },
+  };
   const feedback = {textContent: '', focus() { this.focused = true; }};
-  const nodes = {'#feedback': feedback, '#reply-email-field': {hidden: true}, '#direct-form-note': {hidden: true}, '#contact-intro': {}};
+  const nodes = {'#feedback': feedback, '#reply-email-field': {hidden: true}, '#direct-form-note': {hidden: true}, '#contact-intro': {},
+    '#project-service': projectService, '#project-continue': projectContinue};
   const form = {
-    elements: {email}, reset() { this.didReset = true; },
+    elements: {email, service}, reset() { this.didReset = true; },
     querySelector() { return buttons[0]; }, querySelectorAll() { return buttons; },
     addEventListener(name, fn) { listeners[name] = fn; },
     reportValidity() { return valid; }, setAttribute() {}, removeAttribute() {},
@@ -21,7 +29,8 @@ function setup({endpoint = '', fetchImpl = async () => ({ok: true}), valid = tru
   const values = {name: 'Example Visitor', email: 'visitor@example.com', service: 'Power BI development', message: 'Private project details', _gotcha: ''};
   const requests = [];
   const window = {DELLWOOD_CONFIG: {formspreeEndpoint: endpoint}, location: {}};
-  const document = {querySelector: name => nodes[name], querySelectorAll: () => [], dispatchEvent: event => events.push(event.type)};
+  const document = {querySelector: name => nodes[name], querySelectorAll: selector => selector === '[data-service]' ? [serviceLink] : [],
+    dispatchEvent: event => events.push(event.type)};
   const context = {window, document, navigator: {userAgent: 'iPhone'}, AbortController,
     CustomEvent: class { constructor(type) { this.type = type; } },
     FormData: class { *[Symbol.iterator]() { yield* Object.entries(values); } },
@@ -32,6 +41,20 @@ function setup({endpoint = '', fetchImpl = async () => ({ok: true}), valid = tru
   const submit = channel => listeners.submit({preventDefault() {}, submitter: {value: channel}});
   return {context, form, email, buttons, feedback, events, requests, submit, listeners, nodes};
 }
+
+test('project and service links preselect the contact form without sending an inquiry', () => {
+  const s = setup();
+  const projectService = s.nodes['#project-service'];
+  assert.equal(projectService.disabled, false);
+  s.listeners.serviceLink();
+  assert.equal(s.form.elements.service.value, 'Full stack web development');
+  s.listeners.projectContinue();
+  assert.equal(s.form.elements.service.value, 'Full stack web development');
+  projectService.value = 'CRM & ERP integration';
+  s.listeners.projectContinue();
+  assert.equal(s.form.elements.service.value, 'CRM & ERP integration');
+  assert.equal(s.requests.length, 0);
+});
 
 test('unconfigured form preserves email/SMS and hides direct submission', async () => {
   const s = setup();
