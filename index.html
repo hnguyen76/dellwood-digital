@@ -26,20 +26,44 @@
 <link rel="stylesheet" href="/assets/about-faq.5ecbfa773fd2.css" integrity="sha384-wUA5n/HVXHtKefcFYsue1UWsuEjgFzOvLmewMqxNkkZroPiWWsGfPDWXjLBcmMrr" crossorigin="anonymous">
 <link rel="stylesheet" href="/assets/navigation.ed200c68d802.css" integrity="sha384-7aTDzXWTRHgWB1eqQ/cEyoC1pzxYmzYkW/26W7ALMqshApXbx8lL+MDby2m11x+t" crossorigin="anonymous">
 <link rel="stylesheet" href="/assets/live-chat.cd72a2cdcd98.css" integrity="sha384-okqmad/iecrCWFx5O67INYFhXAqoyDegfeXvcwPWpJ5q5h8TaBqaG11HCt0sUqy9" crossorigin="anonymous">
-<link rel="stylesheet" href="/assets/home.6eb35dbca72f.css" integrity="sha384-2Zxr3L9uddHAhnPO6vGz96FXz//TZ7SbHPoC3oYyAcY5JsUxV9NxfaC5kutJJ0kN" crossorigin="anonymous"><script defer src="/assets/site-config.df4ff4d66be4.js" integrity="sha384-dl/EBf0A5FH7d1KxKGs1t/Hs3zBECApcoj6ctosfMPAnOkehnIGHb2/FB0WOkro9" crossorigin="anonymous"></script><script defer src="/assets/analytics.740c89f38944.js" integrity="sha384-J7qNtYchQ4szFdPblvmzSZuoLgtWVs0ZoPe8xjyqdgBNo41vm4GSMVfbX4WpE1Tf" crossorigin="anonymous"></script></head>
+<link rel="stylesheet" href="/assets/home.be61a1517f14.css" integrity="sha384-TCjp7MpkRq+TUjN7x8KVbz1i8WkLQgIDiYx+W4QSaVHGF8PTM3jlGI9hP4ykX+hW" crossorigin="anonymous"><script defer src="/assets/site-config.df4ff4d66be4.js" integrity="sha384-dl/EBf0A5FH7d1KxKGs1t/Hs3zBECApcoj6ctosfMPAnOkehnIGHb2/FB0WOkro9" crossorigin="anonymous"></script><script defer src="/assets/analytics.740c89f38944.js" integrity="sha384-J7qNtYchQ4szFdPblvmzSZuoLgtWVs0ZoPe8xjyqdgBNo41vm4GSMVfbX4WpE1Tf" crossorigin="anonymous"></script></head>
 <body class="home-page">
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header><a class="brand logo-brand" href="/" aria-label="Dellwood Digital home"><img src="/assets/dellwood-digital-logo-200.png" width="100" height="100" alt="Dellwood Digital"></a><nav aria-label="Main navigation"><a href="/index.html#services">Expertise</a><a href="/portfolio.html">Portfolio</a><a href="/index.html#about">About</a><a href="/index.html#faq">FAQ</a><a class="nav-cta" href="/index.html#contact">Let’s talk</a></nav><details class="mobile-navigation"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="/index.html#services">Expertise</a><a href="/portfolio.html">Portfolio</a><a href="/index.html#about">About</a><a href="/index.html#faq">FAQ</a><a class="nav-cta" href="/index.html#contact">Let’s talk</a></nav></details></header>
 <main id="main-content">
   <div class="home-opening">
-    <section class="home-hero">
-      <img class="home-hero-image" src="/assets/dellwood-consulting.webp"
-        srcset="/assets/dellwood-consulting-small.webp 720w, /assets/dellwood-consulting.webp 1200w"
-        sizes="100vw" width="1200" height="900" fetchpriority="high" alt="">
+    <section class="home-hero" data-hero>
+      <div class="home-hero-scenes" aria-hidden="true">
+        <img class="home-hero-image home-hero-image--analytics is-current" src="/assets/dellwood-hero-analytics.webp"
+          srcset="/assets/dellwood-hero-analytics-small.webp 720w, /assets/dellwood-hero-analytics.webp 1440w"
+          sizes="100vw" width="1440" height="720" fetchpriority="high" alt="">
+        <template>
+          <img class="home-hero-image" src="/assets/dellwood-hero-systems.webp"
+            srcset="/assets/dellwood-hero-systems-small.webp 720w, /assets/dellwood-hero-systems.webp 1440w"
+            sizes="100vw" width="1440" height="720" alt="">
+        </template>
+        <template>
+          <img class="home-hero-image home-hero-image--software" src="/assets/dellwood-hero-software.webp"
+            srcset="/assets/dellwood-hero-software-small.webp 720w, /assets/dellwood-hero-software.webp 1440w"
+            sizes="100vw" width="1440" height="720" alt="">
+        </template>
+        <template>
+          <img class="home-hero-image" src="/assets/dellwood-consulting.webp"
+            srcset="/assets/dellwood-consulting-small.webp 720w, /assets/dellwood-consulting.webp 1200w"
+            sizes="100vw" width="1200" height="900" alt="">
+        </template>
+      </div>
       <div class="home-hero-inner">
         <p class="home-hero-location">Lawrenceville, Georgia</p>
         <h1>Power BI and software<br class="home-hero-break"> built for <span>your business.</span></h1>
         <p class="home-hero-description">We build dashboards, websites and system integrations for teams that want clearer reporting and less manual work.</p>
+      </div>
+      <div class="home-hero-controls" role="group" aria-label="Background scenes" hidden>
+        <button class="home-hero-scene" type="button" aria-label="Data analytics" title="Data analytics" aria-pressed="true"></button>
+        <button class="home-hero-scene" type="button" aria-label="Connected systems" title="Connected systems" aria-pressed="false"></button>
+        <button class="home-hero-scene" type="button" aria-label="Software development" title="Software development" aria-pressed="false"></button>
+        <button class="home-hero-scene" type="button" aria-label="Dashboard collaboration" title="Dashboard collaboration" aria-pressed="false"></button>
+        <button class="home-hero-playback" type="button" aria-label="Pause background animation">Pause</button>
       </div>
     </section>
     <section class="home-start" aria-labelledby="project-start-title">
@@ -228,6 +252,7 @@
 </main>
 <footer><a class="brand" href="/">DELLWOOD<span class="light">DIGITAL</span></a><span>Power BI · Full stack development · CRM &amp; ERP integration · Custom software · Lawrenceville, GA</span><small>© 2026 Dellwood Digital. All rights reserved.</small><nav class="footer-links" aria-label="Footer navigation"><a href="/index.html#about">About</a><a href="/portfolio.html">Portfolio</a><a href="/index.html#faq">FAQ</a><a href="mailto:hello@dellwooddigital.com">Email us</a><a href="tel:+16785512218">Call 678-551-2218</a><a href="/privacy.html">Privacy</a><button type="button" class="analytics-preferences" hidden>Analytics preferences</button></nav></footer><script defer src="/assets/script.e0bab7021e07.js" integrity="sha384-sIWImQrDJPNIrc8+/gN5Uqjrz9v3d+EdUcT4PW5f9jAOaiZUI/yteCvXYqaJcvob" crossorigin="anonymous">
 </script>
+<script defer src="/assets/hero.64adcb412fdd.js" integrity="sha384-VmiEdI6aLvgvLJFPwis0IhqMZXUrveEhkfHfoTDrR2+1GjNmM/b3jMgDwMX/axuF" crossorigin="anonymous"></script>
 <script defer src="/assets/live-chat.7dc7bef0bfa8.js" integrity="sha384-S+WI7QGEEfkmSoBq25fh9zBTWYucecC2l58te0klxMZRyVFsBa8yDTSFr0u/+iaA" crossorigin="anonymous">
 </script>
 <script defer src="/assets/navigation.7e27f53342fb.js" integrity="sha384-TgVZbqE5MKFSqMnhW3RfVm8cIhClfyDMrZY/GSvAk63yAvQWmcby+moDcNcjrG2Q" crossorigin="anonymous">
