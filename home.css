@@ -133,18 +133,14 @@
   gap: 2px;
 }
 
-.home-hero-controls button {
-  min-height: 44px;
-  color: #fff;
-  cursor: pointer;
-}
-
 .home-hero-scene {
   display: grid;
   width: 44px;
+  min-height: 44px;
   place-items: center;
   border: 0;
   background: transparent;
+  cursor: pointer;
 }
 
 .home-hero-scene::before {
@@ -157,16 +153,6 @@
 
 .home-hero-scene[aria-pressed="true"]::before {
   background: var(--home-gold);
-}
-
-.home-hero-playback {
-  margin-left: 8px;
-  min-width: 67px;
-  padding-inline: 10px;
-  border: 1px solid #ffffff70;
-  border-radius: 5px;
-  background: #102f38b5;
-  font-size: .82rem;
 }
 
 .home-start {

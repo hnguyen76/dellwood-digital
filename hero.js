@@ -6,14 +6,13 @@
   const templates = [...scenes.querySelectorAll('template')];
   const controls = hero.querySelector('.home-hero-controls');
   const choices = [...controls.querySelectorAll('.home-hero-scene')];
-  const playback = controls.querySelector('.home-hero-playback');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const frames = [Promise.resolve(scenes.querySelector('.is-current'))];
   let activeIndex = 0;
   let nextIndex = 1;
-  let selection = 0;
+  let rotation = 0;
+  let selectedByVisitor = false;
   let timer;
-  let playing = !reducedMotion.matches;
 
   function loadFrame(index) {
     if (!frames[index]) {
@@ -30,16 +29,18 @@
 
   function scheduleRotation() {
     clearTimeout(timer);
-    if (playing && !document.hidden) {
+    const canAnimate = !selectedByVisitor && !reducedMotion.matches && !document.hidden;
+    hero.classList.toggle('is-paused', !canAnimate);
+    if (canAnimate) {
       timer = setTimeout(() => showScene(nextIndex), 6500);
     }
   }
 
   async function showScene(index) {
-    const request = ++selection;
+    const request = ++rotation;
     nextIndex = (index + 1) % choices.length;
     const frame = await loadFrame(index);
-    if (request !== selection) return;
+    if (request !== rotation) return;
     if (frame && index !== activeIndex) {
       scenes.querySelector('.is-current').classList.remove('is-current');
       frame.classList.add('is-current');
@@ -50,40 +51,20 @@
     scheduleRotation();
   }
 
-  function updatePlayback() {
-    hero.classList.toggle('is-paused', !playing || document.hidden);
-    playback.hidden = reducedMotion.matches;
-    playback.textContent = playing ? 'Pause' : 'Play';
-    playback.setAttribute('aria-label', playing ? 'Pause background animation' : 'Play background animation');
+  function refreshMotion() {
+    if (!selectedByVisitor) rotation++;
     scheduleRotation();
   }
 
   choices.forEach((button, index) => button.addEventListener('click', () => {
-    playing = false;
-    updatePlayback();
+    selectedByVisitor = true;
+    scheduleRotation();
     showScene(index);
   }));
 
-  playback.addEventListener('click', () => {
-    playing = !playing;
-    if (!playing) selection++;
-    updatePlayback();
-  });
-
-  reducedMotion.addEventListener('change', () => {
-    if (reducedMotion.matches) {
-      playing = false;
-      selection++;
-    }
-    updatePlayback();
-  });
-
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) selection++;
-    updatePlayback();
-  });
-
+  reducedMotion.addEventListener('change', refreshMotion);
+  document.addEventListener('visibilitychange', refreshMotion);
   controls.hidden = false;
   hero.classList.add('has-slideshow');
-  updatePlayback();
+  scheduleRotation();
 })();
