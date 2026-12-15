@@ -87,7 +87,7 @@ The portfolio contains anonymized business examples and independent public proje
 
 Portfolio previews use WebP under `assets/portfolio/`; card versions are 800px wide. Keep new images under roughly 150 KB and include dimensions and appropriate alt text.
 
-`dellwood-digital-logo-200.png` is the transparent header logo. The 512px logo is used in structured data, `apple-touch-icon.png` is the 180px home-screen icon, and `og-image.png` is the 1200×630 link-preview image.
+The header logo is an inline SVG mark (same D and gold bars as `favicon.svg`) beside a Manrope wordmark, set in `src/partials/header.html` and styled by `.logo-*` in `style.css`. `dellwood-digital-logo-200.png` is kept for cached pages. The 512px logo is used in structured data, `apple-touch-icon.png` is the 180px home-screen icon, and `og-image.png` is the 1200×630 link-preview image.
 
 ## Live chat and privacy
 

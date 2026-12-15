@@ -21,7 +21,7 @@
 .bars .bar-95{--h:95%}
 .bars .bar-86{--h:86%}
 .bars .bar-100{--h:100%}
-.logo-brand{align-self:stretch}.logo-brand img{display:block;width:100px;height:100px;object-fit:contain}@media(max-width:650px){.logo-brand img{width:76px;height:76px}}
+.logo-brand{gap:12px;color:#122b36;letter-spacing:0;text-decoration:none}.logo-mark{display:block;width:auto;height:50px;flex:none}.logo-word{display:flex;flex-direction:column;line-height:1;white-space:nowrap}.logo-name{font:800 25px/1 Manrope,sans-serif;letter-spacing:.2px}.logo-sub{font:700 10.5px/1 Manrope,sans-serif;letter-spacing:.62em;margin-top:6px;padding-left:1px}@media(max-width:650px){.logo-brand{gap:9px}.logo-mark{height:40px}.logo-name{font-size:20px}.logo-sub{font-size:8.6px;margin-top:5px;letter-spacing:.6em}}
 
 /* Inquiry and analytics controls */
 [hidden]{display:none!important}
