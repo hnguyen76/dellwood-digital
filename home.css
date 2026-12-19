@@ -91,15 +91,6 @@
   padding: clamp(86px, 9vw, 142px) 24px clamp(126px, 12vw, 172px);
 }
 
-.home-hero-location {
-  margin: 0 0 21px;
-  color: #eef4ec;
-  font-size: .78rem;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-
 .home-hero h1 {
   margin: 0;
   font: 400 clamp(2.5rem, 5.55vw, 5.1rem) / 1.02 var(--home-serif);
@@ -255,6 +246,10 @@
   border-top: 1px solid var(--home-line);
 }
 
+.home-service--connectors {
+  grid-column: 1 / -1;
+}
+
 .home-service h3 {
   font-size: clamp(1.18rem, 1.7vw, 1.52rem);
   line-height: 1.23;
@@ -272,6 +267,29 @@
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: .28em;
+}
+
+.home-connector-platforms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  margin: 0 0 5px;
+}
+
+.home-connector-platforms div {
+  padding: 13px 16px;
+  border-left: 3px solid var(--home-gold);
+  background: #fff;
+}
+
+.home-connector-platforms dt {
+  font-weight: 700;
+}
+
+.home-connector-platforms dd {
+  margin: 3px 0 0;
+  color: var(--home-muted);
 }
 
 .home-work-intro {
@@ -402,7 +420,8 @@
 }
 
 @media (max-width: 440px) {
-  .home-service-grid {
+  .home-service-grid,
+  .home-connector-platforms {
     grid-template-columns: minmax(0, 1fr);
   }
 

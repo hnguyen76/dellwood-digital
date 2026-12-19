@@ -73,9 +73,7 @@ GA4 configuration reference: https://developers.google.com/analytics/devguides/c
 
 The domain is registered with Spaceship. GitHub Pages enforces HTTPS. Preserve `CNAME` and `.nojekyll`.
 
-Google Business Profile: https://maps.app.goo.gl/AbLF3cds9xkMJNgp6
-
-The profile website URL should be `https://dellwooddigital.com/` (or the campaign URL above), without `/%23`. The custom 404 recovers `/%23` and `/%23/` in JavaScript by redirecting to `/`, preserving any query and actual fragment. Other missing paths retain a page-not-found message and homepage link. Without JavaScript, the homepage link remains available. GitHub Pages still returns HTTP 404 for the malformed request before the client redirect; correcting the Maps URL remains the preferred fix.
+The Google Business Profile website URL should be `https://dellwooddigital.com/` (or the campaign URL above), without `/%23`. The custom 404 recovers `/%23` and `/%23/` in JavaScript by redirecting to `/`, preserving any query and actual fragment. Other missing paths retain a page-not-found message and homepage link. Without JavaScript, the homepage link remains available. GitHub Pages still returns HTTP 404 for the malformed request before the client redirect; correcting the Maps URL remains the preferred fix.
 
 ## Search and content
 
